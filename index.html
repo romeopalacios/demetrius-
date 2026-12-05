@@ -1,138 +1,501 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Demetrius Holmes — business operations, strategic execution, and thoughtful leadership in Los Angeles.">
-  <title>Demetrius Holmes — Business Operations</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Demetrius Holmes — Strategy &amp; Business Operations Executive</title>
+<link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Demetrius Holmes home">
-      <span class="monogram" aria-hidden="true">DH</span>
-      <span class="brand-name">Demetrius Holmes</span>
-    </a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
-    <nav id="site-nav" aria-label="Primary navigation">
-      <a href="#about">About</a>
-      <a href="#speaker">Speaking</a>
-      <a href="#perspective">Perspective</a>
-      <a class="nav-cta" href="#contact">Connect</a>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="#/" data-nav>Demetrius <span>Holmes</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">&#9776;</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#/" data-nav data-route="home">Home</a>
+      <div class="career-wrap">
+        <button class="career-btn" id="careerBtn" aria-expanded="false" aria-haspopup="true">Career <span class="caret">&#9662;</span></button>
+        <div class="dropdown" id="careerDropdown" role="menu">
+          <a href="#/career/operational-work" data-nav><strong>Operational Work</strong><small>The business behind the brand.</small></a>
+          <a href="#/career/behind-the-camera" data-nav><strong>Behind the Camera</strong><small>Building the show.</small></a>
+          <a href="#/career/in-front-of-the-camera" data-nav><strong>In Front of the Camera</strong><small>The face and the voice.</small></a>
+          <a class="dd-all" href="#/career" data-nav>View All Career &rarr;</a>
+        </div>
+      </div>
+      <a href="#/portfolio/onside-live-commerce" data-nav data-route="portfolio">Portfolio</a>
+      <a href="#/about" data-nav data-route="about">About</a>
+      <a href="#/contact" data-nav data-route="contact">Contact</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy reveal">
-        <p class="eyebrow">Business Operations · Los Angeles</p>
-        <h1 id="hero-title">Turning clear vision into <em>real momentum.</em></h1>
-        <p class="hero-intro">Demetrius Holmes brings judgment, resourcefulness, and follow-through to the people and ideas ready for what’s next.</p>
-        <div class="hero-actions">
-          <a class="button button-gold" href="#contact">Work with Demetrius</a>
-          <a class="text-link" href="#about">Explore his approach</a>
+<main>
+<!-- ================= HOME ================= -->
+<div class="view" id="view-home">
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero-grid">
+        <div>
+          <p class="hero-name">Demetrius Holmes</p>
+          <h1>Strategy &amp; Business Operations Executive</h1>
+          <p class="hero-intro">I'm a business operations professional who brings financial judgment and creative strategy to entertainment, media, and consumer brands. I've led teams, managed commercial partnerships, and helped bring products and productions to market.</p>
+          <div class="btn-row">
+            <a class="btn btn-gold" href="#selected-work" id="viewWorkBtn">View Selected Work</a>
+            <a class="btn btn-ghost" href="#/contact" data-nav>Get in Touch</a>
+          </div>
+          <div class="hero-meta">
+            <span><strong>$306K</strong> &middot; SKN by LH revenue</span>
+            <span><strong>42M</strong> &middot; NAACP campaign impressions</span>
+            <span><strong>$100M+</strong> &middot; Wells Fargo portfolio exposure</span>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/headshot-gray-suit.jpg" alt="Portrait of Demetrius Holmes in a grey suit and turtleneck, smiling" />
         </div>
       </div>
-      <div class="hero-portrait reveal">
-        <div class="portrait-frame">
-          <img src="assets/demetrius-headshot.jpg" alt="Portrait of Demetrius Holmes in a gray suit and turtleneck">
-          <span class="portrait-index">01 / 03</span>
+    </div>
+
+    <section class="block" id="selected-work">
+      <div class="sec-head">
+        <hr class="gold-rule" />
+        <h2>Selected Work</h2>
+        <p>Selected work across entertainment, brand partnerships, and media.</p>
+      </div>
+      <div class="work-grid">
+        <a class="work-card" href="#/role/lori-harvey-enterprises" data-nav>
+          <div class="wc-type">
+            <div class="small">BUSINESS OPERATIONS</div>
+            <div class="big">Partnerships from $30K to $150K+</div>
+          </div>
+          <div class="wc-body">
+            <h3>Lori Harvey Enterprises</h3>
+            <div class="role-line">Director of Financial Strategy and Business Operations, 2020 to 2023</div>
+            <p>As Director of Financial Strategy and Business Operations for model and entrepreneur Lori Harvey, I led business operations, oversaw the creative team, and managed commercial partnerships valued from $30K to $150K+. My work included her Naked Wardrobe fashion collaboration at Nordstrom and SKN by LH, a skincare brand that generated $306K in revenue, earned national press coverage, and sold out a product run.</p>
+            <div class="wc-link">Read the Lori Harvey Enterprises chapter &rarr;</div>
+          </div>
+        </a>
+        <a class="work-card" href="#/role/naacp-image-awards" data-nav>
+          <img src="assets/naacp-awards.jpg" alt="Demetrius Holmes standing at the 56th NAACP Image Awards wall" />
+          <div class="wc-body">
+            <h3>NAACP Image Awards</h3>
+            <div class="role-line">Social Campaign Production, 56th NAACP Image Awards</div>
+            <p>I produced the social media campaign for the 56th NAACP Image Awards nominations special. The campaign generated 42M impressions and reached 26M accounts. The Image Awards honor achievement across entertainment and the arts.</p>
+            <div class="wc-link">Read the NAACP Image Awards chapter &rarr;</div>
+          </div>
+        </a>
+        <a class="work-card" href="#/role/true-transitions" data-nav>
+          <img src="assets/true-transitions-thumb.jpg" alt="True Transitions episode thumbnail — Trust the Process, Part Two, with Jonathan McReynolds" />
+          <div class="wc-body">
+            <h3>True Transitions</h3>
+            <div class="role-line">Founder, Executive Producer &amp; Host</div>
+            <p>True Transitions is my production platform for real conversations and real opportunities. The original interview series is available to watch, and the HBCU Visions Tour, a live college tour, is in development.</p>
+            <div class="wc-link">Read the True Transitions chapter &rarr;</div>
+          </div>
+        </a>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><div class="num">$30K&ndash;$150K+</div><div class="lbl">Commercial partnerships managed at Lori Harvey Enterprises</div></div>
+        <div class="stat"><div class="num">$306K</div><div class="lbl">SKN by LH revenue, with national press coverage and a sold-out product run</div></div>
+        <div class="stat"><div class="num">42M</div><div class="lbl">Impressions from the 56th NAACP Image Awards nominations campaign</div></div>
+        <div class="stat"><div class="num">26M</div><div class="lbl">Accounts reached by the NAACP Image Awards campaign</div></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="sec-head">
+        <hr class="gold-rule" />
+        <h2>Career</h2>
+        <p>Three lanes, one story: the operations behind the brand, the work behind the camera, and the face in front of it. Open any lane to read each role on its own.</p>
+      </div>
+      <div class="path-grid">
+        <a class="path-card" href="#/career/operational-work" data-nav>
+          <h3>Operational Work</h3>
+          <p>The business behind the brand.</p>
+          <div class="roles">Lori Harvey Enterprises<br />Wells Fargo<br />Trevante Rhodes<br />Mid City Neighborhood Council</div>
+          <div class="go" style="margin-top:12px">Explore Operational Work &rarr;</div>
+        </a>
+        <a class="path-card" href="#/career/behind-the-camera" data-nav>
+          <h3>Behind the Camera</h3>
+          <p>Building the show.</p>
+          <div class="roles">NAACP Image Awards<br />True Transitions<br />Mid-City Arts and Music Festival 2027<br />Woman Evolve</div>
+          <div class="go" style="margin-top:12px">Explore Behind the Camera &rarr;</div>
+        </a>
+        <a class="path-card" href="#/career/in-front-of-the-camera" data-nav>
+          <h3>In Front of the Camera</h3>
+          <p>The face and the voice.</p>
+          <div class="roles">ONSIDE<br />True Transitions<br />Fabletics Men<br />Dr. Sebi's Cell Food<br />Modeling and Still Photography</div>
+          <div class="go" style="margin-top:12px">Explore In Front of the Camera &rarr;</div>
+        </a>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="split">
+        <div>
+          <div class="sec-head">
+            <hr class="gold-rule" />
+            <h2>Beyond Operations</h2>
+          </div>
+          <div class="prose">
+            <p>Through LYVE Studios, I host TikTok Shop Live broadcasts for ONSIDE, the men's personal care brand backed by Jayson Tatum and Jude Bellingham and sold at Target. I demonstrate products, answer shoppers' questions, and sell live.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-gold" href="#/portfolio/onside-live-commerce" data-nav>Open the ONSIDE Work Example</a>
+            <a class="btn btn-ghost" href="assets/demetrius-holmes-media-kit.pdf" target="_blank" rel="noopener">View Media Kit</a>
+            <a class="btn btn-ghost" href="https://www.tiktok.com/@useonside/video/7698824683164126477" target="_blank" rel="noopener">Watch on TikTok</a>
+          </div>
         </div>
-        <p class="portrait-caption">Executive capability,<br>in public.</p>
-      </div>
-      <p class="hero-side-note" aria-hidden="true">Strategy · Operations · Leadership</p>
-    </section>
-
-    <section class="statement" id="about">
-      <p class="section-number">01</p>
-      <div class="statement-content reveal">
-        <p class="eyebrow">The operating principle</p>
-        <h2>Big ideas only matter when someone can <span>move them forward.</span></h2>
-        <p>Demetrius works at the intersection of vision and execution—bringing structure to ambiguity, focus to fast-moving work, and a steady hand to the moments that count.</p>
+        <a href="#/portfolio/onside-live-commerce" data-nav aria-label="Open the ONSIDE live commerce work example">
+          <div class="media-frame portrait">
+            <img src="assets/onside-clip1-cover.jpg" alt="Demetrius Holmes hosting live for ONSIDE in front of the ONSIDE product shelves" />
+            <span class="play-badge">&#9654; Watch the broadcast</span>
+          </div>
+        </a>
       </div>
     </section>
 
-    <section class="speaker" id="speaker" aria-labelledby="speaker-title">
-      <div class="speaker-copy reveal">
-        <p class="eyebrow">Brand speaker · Live perspective</p>
-        <h2 id="speaker-title">A voice that makes the brand <span>feel human.</span></h2>
-        <p class="speaker-lede">Demetrius brings ideas off the page and into the room—connecting strategy, culture, and lived experience in a way audiences can remember and act on.</p>
-        <div class="speaker-topics" aria-label="Speaking topics">
-          <span>Brand storytelling</span>
-          <span>Leadership</span>
-          <span>Business culture</span>
+    <section class="block">
+      <div class="split">
+        <img class="tall" src="assets/suit-walking.jpg" alt="Demetrius Holmes walking in a black suit and white shirt" />
+        <div>
+          <div class="sec-head">
+            <hr class="gold-rule" />
+            <h2>The Person Behind the Work</h2>
+          </div>
+          <div class="prose">
+            <p>Some of the best moves in my career started when I saw a chance to learn another side of the business and said yes. I'm drawn to work that makes people's lives better, whether that means creating an opportunity for someone directly or helping a business, story, or community initiative reach the people it can serve.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-gold" href="#/about" data-nav>About Demetrius</a>
+            <a class="btn btn-ghost" href="#/contact" data-nav>Contact</a>
+          </div>
         </div>
-        <a class="text-link" href="#contact">Book Demetrius to speak</a>
       </div>
-      <div class="speaker-media reveal">
-        <div class="speaker-video">
-          <iframe
-            src="https://www.tiktok.com/player/v1/7698824683164126477?description=1&amp;music_info=0&amp;rel=0"
-            title="Demetrius Holmes featured by OnSide"
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share"
-            allowfullscreen></iframe>
+    </section>
+
+    <div class="band">
+      <h2>Connect</h2>
+      <p>For executive strategy and business operations opportunities in entertainment, media, and other creative industries, get in touch.</p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="mailto:demetriuskholmes@gmail.com">Email Me</a>
+        <a class="btn" href="https://www.linkedin.com/in/demetriusmba" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="assets/demetrius-holmes-resume.pdf" target="_blank" rel="noopener">Download R&eacute;sum&eacute;</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CAREER OVERVIEW ================= -->
+<div class="view" id="view-career">
+  <div class="wrap">
+    <div class="crumb"><a href="#/" data-nav>Home</a> &rsaquo; Career</div>
+    <div class="page-head">
+      <hr class="gold-rule" />
+      <h1>Career</h1>
+      <p style="color:var(--muted);max-width:44em;margin:0">Three lanes, twelve roles — and the story behind each one. Operational work, behind the camera, and in front of it.</p>
+    </div>
+    <div id="careerOverview"></div>
+  </div>
+</div>
+
+<!-- ================= CATEGORY ================= -->
+<div class="view" id="view-category">
+  <div class="wrap">
+    <div class="crumb"><a href="#/" data-nav>Home</a> &rsaquo; <a href="#/career" data-nav>Career</a> &rsaquo; <span id="catCrumb"></span></div>
+    <div class="page-head">
+      <hr class="gold-rule" />
+      <h1 id="catTitle"></h1>
+      <p id="catIntro" style="color:var(--muted);max-width:44em;margin:0"></p>
+    </div>
+    <div class="role-list" id="catRoles"></div>
+    <div class="next-nav">
+      <a class="btn btn-ghost" href="#/career" data-nav>&larr; All Career Categories</a>
+      <a class="btn btn-gold" href="#/contact" data-nav>Get in Touch</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= ROLE DETAIL ================= -->
+<div class="view" id="view-role">
+  <div class="wrap">
+    <div class="crumb"><a href="#/" data-nav>Home</a> &rsaquo; <a href="#/career" data-nav>Career</a> &rsaquo; <a id="roleCrumbCat" href="#/career" data-nav></a> &rsaquo; <span id="roleCrumbName"></span></div>
+    <div class="page-head">
+      <hr class="gold-rule" />
+      <h1 id="roleTitle"></h1>
+      <div class="role-line" id="roleLine"></div>
+    </div>
+    <div id="roleMedia"></div>
+    <div class="detail-grid" style="margin-top:22px">
+      <div>
+        <div class="prose" id="roleBody"></div>
+        <div id="roleProof"></div>
+        <div class="sub-blocks" id="roleSubs"></div>
+        <div class="btn-row" id="roleActions" style="margin-top:22px"></div>
+      </div>
+      <aside class="fact-box">
+        <h3>AT A GLANCE</h3>
+        <dl id="roleFacts"></dl>
+      </aside>
+    </div>
+    <div class="next-nav" id="roleNext"></div>
+  </div>
+</div>
+
+<!-- ================= PORTFOLIO ================= -->
+<div class="view" id="view-portfolio">
+  <div class="wrap">
+    <div class="crumb"><a href="#/" data-nav>Home</a> &rsaquo; Portfolio</div>
+    <div class="page-head">
+      <hr class="gold-rule" />
+      <h1>Portfolio</h1>
+      <p style="color:var(--muted);max-width:44em;margin:0">Selected work across entertainment, brand partnerships, and media.</p>
+    </div>
+
+    <!-- ONSIDE -->
+    <article class="piece">
+      <div class="piece-head">
+        <hr class="gold-rule" />
+        <h2>ONSIDE Live Commerce</h2>
+        <div class="role-line">Live Host &mdash; Through LYVE Studios</div>
+      </div>
+      <div class="media-hero">
+        <a class="media-frame portrait" href="https://www.tiktok.com/@useonside/video/7698824683164126477" target="_blank" rel="noopener" aria-label="Watch this ONSIDE broadcast on TikTok">
+          <img src="assets/onside-clip1-cover.jpg" alt="Demetrius Holmes hosting live for ONSIDE in front of the ONSIDE product shelves" />
+          <span class="play-badge">&#9654; Watch on TikTok</span>
+        </a>
+        <div class="star-col">
+          <figure>
+            <img src="assets/tatum.jpg" alt="Jayson Tatum holding an ONSIDE body wash" />
+            <figcaption>Jayson Tatum</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/bellingham.jpg" alt="Jude Bellingham with an ONSIDE spray" />
+            <figcaption>Jude Bellingham</figcaption>
+          </figure>
         </div>
-        <div class="speaker-caption"><span>Watch</span> Demetrius in conversation with OnSide</div>
       </div>
+      <div class="clip-strip">
+        <a class="clip-card" href="https://www.tiktok.com/@useonside/video/7698824683164126477" target="_blank" rel="noopener" aria-label="Watch ONSIDE broadcast 1 on TikTok">
+          <img src="assets/onside-clip1-cover.jpg" alt="ONSIDE broadcast 1 cover — Demetrius Holmes hosting live" />
+          <span class="cc-label">Broadcast 1 &middot; Watch &rarr;</span>
+        </a>
+        <a class="clip-card" href="https://www.tiktok.com/@useonside/video/7704147180046552333" target="_blank" rel="noopener" aria-label="Watch ONSIDE broadcast 2 on TikTok">
+          <img src="assets/onside-clip2-cover.jpg" alt="ONSIDE broadcast 2 cover — Demetrius Holmes hosting live in a white shirt" />
+          <span class="cc-label">Broadcast 2 &middot; Watch &rarr;</span>
+        </a>
+        <a class="clip-card" href="https://www.tiktok.com/@useonside/video/7701609305551785229" target="_blank" rel="noopener" aria-label="Watch ONSIDE broadcast 3 on TikTok">
+          <img src="assets/onside-clip3-cover.jpg" alt="ONSIDE broadcast 3 cover — Demetrius Holmes hosting live" />
+          <span class="cc-label">Broadcast 3 &middot; Watch &rarr;</span>
+        </a>
+      </div>
+      <div class="story-grid">
+        <div class="story-col">
+          <h3>The Project</h3>
+          <div class="prose">
+            <p>Through LYVE Studios, I host TikTok Shop Live broadcasts for ONSIDE, the men's personal care brand backed by Jayson Tatum and Jude Bellingham and sold at Target.</p>
+          </div>
+        </div>
+        <div class="story-col">
+          <h3>What I Did</h3>
+          <div class="prose">
+            <p>I demonstrate products, answer shoppers' questions, and sell live.</p>
+          </div>
+        </div>
+        <div class="story-col">
+          <h3>The Result</h3>
+          <div class="stat-row" style="grid-template-columns:1fr 1fr;margin-top:0">
+            <div class="stat"><div class="num">TikTok Shop Live</div><div class="lbl">The broadcast format — products demonstrated and sold on air</div></div>
+            <div class="stat"><div class="num">Target</div><div class="lbl">Where ONSIDE, a men's personal care brand, is sold</div></div>
+            <div class="stat"><div class="num">Jayson Tatum</div><div class="lbl">Backing the ONSIDE brand</div></div>
+            <div class="stat"><div class="num">Jude Bellingham</div><div class="lbl">Backing the ONSIDE brand</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="btn-row piece-actions">
+        <a class="btn btn-gold" href="https://www.tiktok.com/@useonside/video/7698824683164126477" target="_blank" rel="noopener">Watch on TikTok</a>
+        <a class="btn btn-ghost" href="assets/demetrius-holmes-media-kit.pdf" target="_blank" rel="noopener">View Media Kit</a>
+        <a class="btn btn-ghost" href="#/role/onside" data-nav>ONSIDE Career Entry</a>
+      </div>
+    </article>
+
+    <!-- NAACP -->
+    <article class="piece">
+      <div class="piece-head">
+        <hr class="gold-rule" />
+        <h2>NAACP Image Awards</h2>
+        <div class="role-line">Social Campaign Production, 56th NAACP Image Awards</div>
+      </div>
+      <div class="media-frame wide">
+        <img src="assets/naacp-awards.jpg" alt="Demetrius Holmes standing at the 56th NAACP Image Awards wall" />
+      </div>
+      <div class="story-grid">
+        <div class="story-col">
+          <h3>The Project</h3>
+          <div class="prose">
+            <p>The 56th NAACP Image Awards nominations special. The Image Awards honor achievement across entertainment and the arts.</p>
+          </div>
+        </div>
+        <div class="story-col">
+          <h3>What I Did</h3>
+          <div class="prose">
+            <p>I produced the social media campaign for the 56th NAACP Image Awards nominations special.</p>
+          </div>
+        </div>
+        <div class="story-col">
+          <h3>The Result</h3>
+          <div class="big-stats">
+            <div class="big-stat"><div class="num">42M</div><div class="lbl">Impressions generated by the campaign</div></div>
+            <div class="big-stat"><div class="num">26M</div><div class="lbl">Accounts reached by the campaign</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="btn-row piece-actions">
+        <a class="btn btn-gold" href="#/role/naacp-image-awards" data-nav>Read the NAACP Image Awards Chapter</a>
+        <a class="btn btn-ghost" href="#/contact" data-nav>Get in Touch</a>
+      </div>
+    </article>
+
+    <!-- TRUE TRANSITIONS -->
+    <article class="piece">
+      <div class="piece-head">
+        <hr class="gold-rule" />
+        <h2>True Transitions</h2>
+        <div class="role-line">Founder, Executive Producer &amp; Host</div>
+      </div>
+      <a class="media-frame" href="https://www.youtube.com/watch?v=YcPv8XLtI2o" target="_blank" rel="noopener" aria-label="Watch this True Transitions episode on YouTube">
+        <img src="assets/true-transitions-maxres.jpg" alt="True Transitions episode thumbnail — Trust the Process, Part Two, with Jonathan McReynolds" />
+        <span class="play-badge">&#9654; Watch the Episode</span>
+      </a>
+      <div class="story-grid">
+        <div class="story-col">
+          <h3>The Project</h3>
+          <div class="prose">
+            <p>True Transitions is my production platform for real conversations and real opportunities.</p>
+          </div>
+        </div>
+        <div class="story-col">
+          <h3>What I Did</h3>
+          <div class="prose">
+            <p>Founder, Executive Producer &amp; Host of the original interview series.</p>
+          </div>
+        </div>
+        <div class="story-col">
+          <h3>The Result</h3>
+          <div class="prose">
+            <p>The original interview series is available to watch, and the HBCU Visions Tour, a live college tour, is in development.</p>
+          </div>
+        </div>
+      </div>
+      <div class="btn-row piece-actions">
+        <a class="btn btn-gold" href="https://www.youtube.com/watch?v=YcPv8XLtI2o" target="_blank" rel="noopener">Watch This Episode</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@truetransitions" target="_blank" rel="noopener">Watch True Transitions</a>
+        <a class="btn btn-ghost" href="#/role/true-transitions" data-nav>Read the True Transitions Chapter</a>
+      </div>
+    </article>
+
+    <div class="band">
+      <h2>Connect</h2>
+      <p>For executive strategy and business operations opportunities in entertainment, media, and other creative industries, get in touch.</p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="mailto:demetriuskholmes@gmail.com">Email Me</a>
+        <a class="btn" href="#/contact" data-nav>Contact</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<div class="view" id="view-about">
+  <div class="wrap">
+    <div class="crumb"><a href="#/" data-nav>Home</a> &rsaquo; About</div>
+    <div class="page-head">
+      <hr class="gold-rule" />
+      <h1>The Person Behind the Work</h1>
+    </div>
+    <div class="split">
+      <img class="tall" src="assets/suit-walking.jpg" alt="Demetrius Holmes walking in a black suit and white shirt" />
+      <div>
+        <div class="prose">
+          <p>Some of the best moves in my career started when I saw a chance to learn another side of the business and said yes. I'm drawn to work that makes people's lives better, whether that means creating an opportunity for someone directly or helping a business, story, or community initiative reach the people it can serve.</p>
+          <p>In Wells Fargo's Restaurant Finance group, I supported multi-unit restaurant operators with $100M+ in portfolio exposure, structuring credit facilities from $1M to $30M and covering treasury, liquidity, and credit structures for complex commercial clients. I also served as Chief of Staff to Trevante Rhodes, the actor known for Moonlight, Netflix's Bird Box, and Hulu's Mike.</p>
+        </div>
+        <div class="sec-head" style="margin:30px 0 12px">
+          <h2 style="font-size:1.3rem">Beyond Operations</h2>
+        </div>
+        <div class="prose">
+          <p>Through LYVE Studios, I host TikTok Shop Live broadcasts for ONSIDE, the men's personal care brand backed by Jayson Tatum and Jude Bellingham and sold at Target. I demonstrate products, answer shoppers' questions, and sell live.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="assets/demetrius-holmes-resume.pdf" target="_blank" rel="noopener">Download R&eacute;sum&eacute;</a>
+          <a class="btn btn-ghost" href="assets/demetrius-holmes-media-kit.pdf" target="_blank" rel="noopener">View Media Kit</a>
+          <a class="btn btn-ghost" href="#/career" data-nav>View Career</a>
+          <a class="btn btn-ghost" href="#/contact" data-nav>Get in Touch</a>
+        </div>
+      </div>
+    </div>
+    <section class="block">
+      <div class="sec-head">
+        <hr class="gold-rule" />
+        <h2>Career Chapters</h2>
+        <p>Read each chapter on its own.</p>
+      </div>
+      <div class="role-list" id="aboutRoles"></div>
     </section>
+  </div>
+</div>
 
-    <section class="feature" id="perspective">
-      <div class="feature-photo reveal">
-        <img src="assets/demetrius-smile.jpg" alt="Demetrius Holmes smiling in a gray suit">
+<!-- ================= CONTACT ================= -->
+<div class="view" id="view-contact">
+  <div class="wrap">
+    <div class="crumb"><a href="#/" data-nav>Home</a> &rsaquo; Contact</div>
+    <div class="page-head">
+      <hr class="gold-rule" />
+      <h1>Connect</h1>
+      <p style="color:var(--ink-soft);max-width:42em;margin:6px 0 0;font-size:1.05rem">For executive strategy and business operations opportunities in entertainment, media, and other creative industries, get in touch.</p>
+    </div>
+    <div class="contact-actions">
+      <a href="mailto:demetriuskholmes@gmail.com">
+        <strong>Email Me &rarr;</strong>
+        <small>demetriuskholmes@gmail.com</small>
+      </a>
+      <a href="https://www.linkedin.com/in/demetriusmba" target="_blank" rel="noopener">
+        <strong>LinkedIn &rarr;</strong>
+        <small>linkedin.com/in/demetriusmba</small>
+      </a>
+      <a href="assets/demetrius-holmes-resume.pdf" target="_blank" rel="noopener">
+        <strong>Download R&eacute;sum&eacute; &rarr;</strong>
+        <small>Demetrius Holmes — R&eacute;sum&eacute; (PDF)</small>
+      </a>
+    </div>
+    <div class="band">
+      <h2>Selected Work</h2>
+      <p>Selected work across entertainment, brand partnerships, and media.</p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="#/" data-nav id="contactWorkBtn">View Selected Work</a>
+        <a class="btn" href="#/career" data-nav>View Career</a>
       </div>
-      <div class="feature-copy reveal">
-        <p class="eyebrow">A grounded point of view</p>
-        <blockquote>“Real conversations. Real clarity about the next best move.”</blockquote>
-        <p>Warm without being loud. Direct without losing the human thread. Demetrius believes the best work starts with an honest read of where things are—and a practical plan for where they can go.</p>
-        <a class="text-link light" href="#contact">Start a conversation</a>
-      </div>
-    </section>
+    </div>
+  </div>
+</div>
+</main>
 
-    <section class="principles">
-      <div class="section-heading reveal">
-        <div><p class="eyebrow">Built for the long game</p><h2>The standard<br>behind the work.</h2></div>
-      </div>
-      <div class="principle-grid">
-        <article class="reveal"><span>01</span><h3>Listen first.</h3><p>Context changes everything. Start by understanding the room, the people, and the real constraint.</p></article>
-        <article class="reveal"><span>02</span><h3>Make it useful.</h3><p>Strategy earns its keep in application. Every insight should point toward a clear decision or next step.</p></article>
-        <article class="reveal"><span>03</span><h3>Finish strong.</h3><p>Trust is built in the follow-through: specific work, verified details, and commitments kept.</p></article>
-      </div>
-    </section>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span class="f-name">Demetrius Holmes</span>
+    <span>Los Angeles, California</span>
+    <span>&copy; 2027 Demetrius Holmes</span>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#/career" data-nav>Career</a>
+      <a href="#/portfolio/onside-live-commerce" data-nav>Portfolio</a>
+      <a href="#/about" data-nav>About</a>
+      <a href="#/contact" data-nav>Contact</a>
+    </nav>
+  </div>
+</footer>
 
-    <section class="contact" id="contact">
-      <div class="contact-mark" aria-hidden="true">DH</div>
-      <div class="contact-copy reveal">
-        <p class="eyebrow">Let’s move the work forward</p>
-        <h2>What are you<br>building next?</h2>
-        <p>For strategic partnerships, business opportunities, and thoughtful conversations, get in touch.</p>
-        <button class="button button-gold" type="button" id="contact-button">Start a conversation</button>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <a class="brand footer-brand" href="#top"><span class="monogram">DH</span><span class="brand-name">Demetrius Holmes</span></a>
-    <p>Business Operations · Los Angeles</p>
-    <div><a href="#about">About</a><a href="#speaker">Speaking</a><a href="#perspective">Perspective</a><a href="#contact">Connect</a></div>
-    <p class="copyright">© <span id="year"></span> Demetrius Holmes</p>
-  </footer>
-
-  <dialog id="contact-dialog">
-    <button class="dialog-close" aria-label="Close contact form">×</button>
-    <p class="eyebrow">Start a conversation</p>
-    <h2>Tell me what<br>you’re building.</h2>
-    <form id="contact-form">
-      <label>Name<input name="name" autocomplete="name" required></label>
-      <label>Email<input type="email" name="email" autocomplete="email" required></label>
-      <label>What’s on your mind?<textarea name="message" rows="4" required></textarea></label>
-      <button class="button button-gold" type="submit">Send inquiry</button>
-      <p class="form-note">This preview form is ready to connect to Demetrius’s preferred email or CRM.</p>
-    </form>
-  </dialog>
-  <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
