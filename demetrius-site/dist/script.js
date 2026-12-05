@@ -208,7 +208,7 @@ var ROLES = {
       ["Sold At", "Target"],
       ["Format", "TikTok Shop Live"]
     ],
-    media: { src: "assets/onside-clip1-cover.jpg", alt: "Demetrius Holmes hosting live for ONSIDE in front of the ONSIDE product shelves", href: "https://www.tiktok.com/@useonside/video/7698824683164126477", badge: "Watch on TikTok", portrait: true },
+    media: { tiktokId: "7698824683164126477", title: "ONSIDE broadcast 1 on TikTok" },
     actions: [
       { label: "Open the Full Work Example", href: "#/portfolio/onside-live-commerce", gold: true },
       { label: "Watch on TikTok", href: "https://www.tiktok.com/@useonside/video/7698824683164126477", external: true }
@@ -387,10 +387,12 @@ function renderRole(id){
   document.getElementById("roleTitle").textContent = r.name;
   document.getElementById("roleLine").textContent = r.line;
   var mediaHtml = "";
-  if (r.media) {
+  if (r.media && r.media.tiktokId) {
+    mediaHtml = '<iframe class="tiktok-player" src="https://www.tiktok.com/player/v1/' + esc(r.media.tiktokId) + '" title="' + esc(r.media.title) + '" loading="lazy" allow="fullscreen" allowfullscreen></iframe>';
+  } else if (r.media) {
     var img = '<img src="' + r.media.src + '" alt="' + esc(r.media.alt) + '" />';
     if (r.media.href) {
-      mediaHtml = '<a class="media-frame' + (r.media.portrait ? " portrait" : "") + '" href="' + r.media.href + '" target="_blank" rel="noopener">' + img + '<span class="play-badge">&#9654; ' + esc(r.media.badge || "Watch") + '</span></a>';
+      mediaHtml = '<a class="media-frame" href="' + r.media.href + '" target="_blank" rel="noopener">' + img + '<span class="play-badge">&#9654; ' + esc(r.media.badge || "Watch") + '</span></a>';
     } else {
       mediaHtml = '<div class="media-frame">' + img + '</div>';
     }
