@@ -107,10 +107,13 @@
   .wc-link{margin-top:auto;padding-top:10px;font-weight:700;color:var(--gold-deep);font-size:.92rem}
   .wc-type{
     aspect-ratio:16/10;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;
-    background:var(--ink);color:#F6F2EA;padding:20px;
+    /* Photo: https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg */
+    background:linear-gradient(transparent 20%,rgba(20,15,10,.76) 60%,rgba(20,15,10,.92)),
+      url("assets/business-operations.jpg") center/cover var(--ink);
+    color:white;padding:20px;
   }
   .wc-type .big{font-size:1.5rem;font-weight:700;line-height:1.2}
-  .wc-type .small{color:var(--gold);font-size:.85rem;font-weight:700;letter-spacing:.06em}
+  .wc-type .small{color:#ffe595;font-size:.85rem;font-weight:700;letter-spacing:.06em}
 
   .stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
   @media (max-width:900px){.stat-row{grid-template-columns:repeat(2,1fr)}}
