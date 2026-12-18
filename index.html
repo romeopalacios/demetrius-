@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
+<meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
 <title>Demetrius Holmes — Strategy &amp; Business Operations Executive</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@120,300;120,400&amp;family=Bodoni+Moda:wght@400;700&amp;display=swap" />
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -13,6 +14,10 @@
 <header class="site-nav">
   <div class="nav-inner">
     <a class="brand" href="#/" data-nav>Demetrius <span>Holmes</span></a>
+    <div class="social">
+      <a href="mailto:demetriuskholmes@gmail.com" aria-label="Email Demetrius"><svg width="21" height="16" viewBox="0 0 21 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1" y="1" width="19" height="14"/><path d="M1 2l9.5 7L20 2"/></svg></a>
+      <a href="https://www.linkedin.com/in/demetriusmba" aria-label="LinkedIn">in</a>
+    </div>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">&#9776;</button>
     <nav class="nav-links" id="navLinks" aria-label="Main">
       <a href="#/" data-nav data-route="home">Home</a>
@@ -35,29 +40,31 @@
 <main>
 <!-- ================= HOME ================= -->
 <div class="view" id="view-home">
+  <div class="hero">
+    <h1>Demetrius <span>Holmes</span></h1>
+    <p>strategy <span>・</span> business operations <span>・</span> production <span>・</span> live commerce</p>
+    <a href="#selected-work" id="viewWorkBtn" class="down" aria-label="Explore selected work"></a>
+  </div>
   <div class="wrap">
-    <div class="hero">
-      <div class="hero-grid">
+    <section class="block">
+      <div class="split">
+        <img class="tall" src="assets/suit-walking.jpg" alt="Demetrius Holmes walking in a black suit and white shirt" />
         <div>
-          <p class="hero-name">Demetrius Holmes</p>
-          <h1>Strategy &amp; Business Operations Executive</h1>
-          <p class="hero-intro">I'm a business operations professional who brings financial judgment and creative strategy to entertainment, media, and consumer brands. I've led teams, managed commercial partnerships, and helped bring products and productions to market.</p>
+          <div class="sec-head">
+            <hr class="gold-rule" />
+            <h2>The Person Behind the Work</h2>
+          </div>
+          <div class="prose">
+            <p>I'm a business operations professional who brings financial judgment and creative strategy to entertainment, media, and consumer brands. I've led teams, managed commercial partnerships, and helped bring products and productions to market.</p>
+            <p>Some of the best moves in my career started when I saw a chance to learn another side of the business and said yes. I'm drawn to work that makes people's lives better, whether that means creating an opportunity for someone directly or helping a business, story, or community initiative reach the people it can serve.</p>
+          </div>
           <div class="btn-row">
-            <a class="btn btn-gold" href="#selected-work" id="viewWorkBtn">View Selected Work</a>
-            <a class="btn btn-ghost" href="#/contact" data-nav>Get in Touch</a>
+            <a class="btn btn-gold" href="#/about" data-nav>About Demetrius</a>
+            <a class="btn btn-ghost" href="#/contact" data-nav>Contact</a>
           </div>
-          <div class="hero-meta">
-            <span><strong>$306K</strong> &middot; SKN by LH revenue</span>
-            <span><strong>42M</strong> &middot; NAACP campaign impressions</span>
-            <span><strong>$100M+</strong> &middot; Wells Fargo portfolio exposure</span>
-          </div>
-        </div>
-        <div class="hero-photo">
-          <img src="assets/headshot-gray-suit.jpg" alt="Portrait of Demetrius Holmes in a grey suit and turtleneck, smiling" />
         </div>
       </div>
-    </div>
-
+    </section>
     <section class="block" id="selected-work">
       <div class="sec-head">
         <hr class="gold-rule" />
@@ -152,24 +159,7 @@
       </div>
     </section>
 
-    <section class="block">
-      <div class="split">
-        <img class="tall" src="assets/suit-walking.jpg" alt="Demetrius Holmes walking in a black suit and white shirt" />
-        <div>
-          <div class="sec-head">
-            <hr class="gold-rule" />
-            <h2>The Person Behind the Work</h2>
-          </div>
-          <div class="prose">
-            <p>Some of the best moves in my career started when I saw a chance to learn another side of the business and said yes. I'm drawn to work that makes people's lives better, whether that means creating an opportunity for someone directly or helping a business, story, or community initiative reach the people it can serve.</p>
-          </div>
-          <div class="btn-row">
-            <a class="btn btn-gold" href="#/about" data-nav>About Demetrius</a>
-            <a class="btn btn-ghost" href="#/contact" data-nav>Contact</a>
-          </div>
-        </div>
-      </div>
-    </section>
+
 
     <div class="band">
       <h2>Connect</h2>
