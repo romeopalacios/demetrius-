@@ -272,6 +272,7 @@
   .footer-inner{max-width:1120px;margin:0 auto;padding:28px 20px 36px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline}
   .footer-inner .f-name{font-weight:700;font-size:1.05rem}
   .footer-inner span{color:var(--muted);font-size:.92rem}
+  .design-credit{flex-basis:100%;text-align:center;margin-top:12px;text-underline-offset:3px}
   .footer-nav{margin-left:auto;display:flex;flex-wrap:wrap;gap:4px}
   .footer-nav a{color:var(--gold-deep);font-weight:700;text-decoration:none;padding:10px 8px;font-size:.9rem}
 
